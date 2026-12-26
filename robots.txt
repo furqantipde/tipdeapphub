@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tipdeapphub.web.app/sitemap.xml
+Sitemap: https://tipde.online/sitemap.xml
